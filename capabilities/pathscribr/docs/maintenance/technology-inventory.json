@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-11-24",
+  "reviewed_on": "2026-12-06",
   "repository_runtime": "documentation-only",
   "technologies": [
     {
@@ -20,7 +20,7 @@
       "name": "Mermaid",
       "role": "documented process-diagram output format",
       "in_place_version": "unknown; no renderer or dependency is checked in",
-      "latest_stable_as_of_review": "12.3.0",
+      "latest_stable_as_of_review": "12.4.1",
       "source": "https://github.com/mermaid-js/mermaid/releases"
     },
     {
@@ -76,7 +76,7 @@
       "name": "Node.js LTS",
       "role": "bundled helper tests in seven private dependency-free packages",
       "in_place_version": "unknown; no repository runtime pin",
-      "latest_stable_as_of_review": "26.13.1",
+      "latest_stable_as_of_review": "26.14.0",
       "source": "https://nodejs.org/dist/index.json"
     },
     {
@@ -96,5 +96,5 @@
     "requirements.txt",
     "pyproject.toml"
   ],
-  "release_baselines_checked_on": "2026-11-24"
+  "release_baselines_checked_on": "2026-12-06"
 }
