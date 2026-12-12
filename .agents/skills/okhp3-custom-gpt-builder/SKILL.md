@@ -371,6 +371,7 @@ Every response from this skill must conform to the following contract. Deviation
 | `references/knowledge-engineering.md` | RAG mechanics, file preparation, folder taxonomy, retrieval testing |
 | `references/actions-and-apps.md` | Actions vs Apps/connectors, OpenAPI patterns, production constraints, OAuth, governance |
 | `references/platform-comparison.md` | GPT vs. Gem vs. Copilot Declarative Agent (full three-way comparison) |
+| `references/platform-evaluation-and-builder-flow.md` | Claude as builder, Agent Skill as fourth target, cross-tool builder flow, bidirectional build and reverse-engineer pattern |
 | `references/quality-tiers.md` | Four-tier scoring rubric, weighted criteria, portfolio triage |
 | `references/taxonomy.md` | 16-term taxonomy of adjacent AI constructs |
 | `references/eval-and-redteam.md` | Systematic test pack, adversarial cases, test log template |

@@ -6,6 +6,14 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [Unreleased]
+
+### Added
+- `references/platform-evaluation-and-builder-flow.md`: Claude builder evaluation, Agent Skill as a fourth target, cross-tool builder flow, and the bidirectional build and reverse-engineer pattern, preserved from June 2026 session records
+- `SKILL.md` and `MANIFEST.md`: inventory rows for the new reference (no behavioral change)
+
+---
+
 ## [1.3.0] - 2026-07-20
 
 ### Added
