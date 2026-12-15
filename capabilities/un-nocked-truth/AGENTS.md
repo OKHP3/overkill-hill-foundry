@@ -38,6 +38,7 @@ Do not infer a product runtime, API contract, model behavior, data flow, deploym
 - `README.md`: repository orientation, current workspace status, map, and product boundary.
 - [Shared project asset guide](docs/project-assets.md) with links to the 13 original documents, the two logo designs and four design references.
 - `docs/technology-inventory.md`: evidence-backed inventory of the current tooling, dependency, and maintenance state.
+- `docs/notion-os-scaffolding.md`: partial record of the private Notion workspace scaffolding, with captured scope rules, gaps and open owner questions.
 - `requirements.txt`: pins `PyYAML==6.0.3` for seeded skill validation scripts.
 - `.github/dependabot.yml`: weekly Dependabot checks for pip and GitHub Actions dependencies.
 - `.agents/skills/`: local agent skills and their supporting references, assets, scripts, tests, evaluations, and benchmark records. These are guidance resources, not application code.

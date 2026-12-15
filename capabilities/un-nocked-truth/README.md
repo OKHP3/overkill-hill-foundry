@@ -31,6 +31,8 @@ production-ready.
 - [.agents/prompts/](.agents/prompts/): project onboarding and migration prompts.
 - [docs/technology-inventory.md](docs/technology-inventory.md): current tooling and
   dependency inventory.
+- [docs/notion-os-scaffolding.md](docs/notion-os-scaffolding.md): partial record of
+  the private Notion workspace scaffolding and its scope rules.
 
 ## Repository map
 

@@ -360,6 +360,7 @@ Tools for evaluating prompt quality, resolving competing versions, and maintaini
 | The wider OverKill / AskJamie / Glee-fully ecosystem | [Seven-element universe research](docs/universe-research.md) |
 | Website and workbench alignment | [Parent feature-page parity review](docs/research/foundry-feature-page-parity-review.md) |
 | Working across agent hosts | [Collaboration and handoff protocol](docs/agent-collaboration.md) |
+| Custom GPT to Agent Skill strategy and RAG design | [Deploy strategy](docs/custom-gpt-skill-deploy-strategy.md) · [RAG chunking framework](docs/rag-chunking-framework.md) |
 | Dependencies and maintenance | [Technology inventory](docs/technology-inventory.md) · [Update plan](docs/technology-update-plan.md) |
 | Changes and licensing | [Changelog](CHANGELOG.md) · [Apache 2.0 license](LICENSE) |
 
