@@ -71,6 +71,8 @@ Cage Fight-Rᵧ is a general-purpose refinement utility — it sits outside the 
 - Producing RAG-optimized knowledge files from verbose source documents
 - Resolving conflicts between Scaffold versions from ScafFrosto-Rᵧ exports
 
+When the target is a RAG knowledge file, the [RAG chunking framework](../../docs/rag-chunking-framework.md) records captured defaults for chunk size and overlap by content profile and query type.
+
 ---
 
 ## Quick-Start

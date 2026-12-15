@@ -41,6 +41,7 @@ Platform details change frequently. Before stating limits, feature availability,
 | `references/knowledge-engineering.md` | Knowledge-file preparation, retrieval behavior, manifest strategy, testing | High |
 | `references/actions-and-apps.md` | Actions, Apps/connectors, OpenAPI, auth, privacy, and verification guidance | High |
 | `references/platform-comparison.md` | Custom GPT vs Gemini Gem vs Copilot declarative agent comparison | Medium; verify current platform facts |
+| `references/platform-evaluation-and-builder-flow.md` | Claude builder evaluation, Agent Skill target, builder flow, bidirectional pattern | Medium; dated June 2026, verify current platform facts |
 | `references/quality-tiers.md` | Poor/acceptable/good/exemplary rubric and triage model | High |
 | `references/taxonomy.md` | Mapping across GPTs, Projects, chats, prompts, RAG, MCP, agents, skills, etc. | Medium |
 | `references/eval-and-redteam.md` | Test prompt strategy, adversarial cases, and test logging | High |

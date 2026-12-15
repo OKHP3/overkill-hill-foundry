@@ -44,6 +44,7 @@ This is a single Git repository. No nested Git repositories were found.
 - `docs/ledgers/`: the five PathScrib-R ledger specifications.
 - `docs/procedures/ris_pathscrib-r.md`: procedural examples and output contracts, though the file currently contains duplicated or embedded ledger material as well.
 - `docs/maintenance/`: technology inventory documentation and its machine-readable source of truth.
+- `docs/notion-workbench-setup.md`: partial record of the private Notion process-capture workbench and an index of its four artifacts, whose bodies are not yet preserved.
 - `knowledge/casebooks/`: reference casebooks covering process modeling, requirements elicitation, BPMN, Mermaid, governance, measurement, risk, continuous improvement, and related topics.
 - `knowledge/rag/`: RAG implementation, process-modeling, and PlantUML guidance.
 - `.agents/skills/`: 35 local Agent Skills and their supporting assets, scripts, tests, benchmarks, and evaluation fixtures.

@@ -1,3 +1,9 @@
+# Notion capture preservation - 2026-12-12
+
+- Preserve five private Notion capture records as public, scrubbed Markdown: Un-Nocked Truth's Notion workspace scaffolding, PathScrib-R's Notion workbench setup, a cross-capability RAG chunking framework, a Claude and Agent Skill platform evaluation with builder flow, and the Custom GPT to Agent Skill deploy strategy.
+- Mark thin captures as partial and list their gaps; nothing absent from a capture was reconstructed.
+- Index the new documents from the README project guide, both capability guides, Cage Fight-Rᵧ, and the custom GPT builder skill's manifest and changelog.
+
 # Build-in-public banner - 2026-10-17
 
 - Add an under-construction, build-in-public notice to the README so visitors from public profiles see the same maturity framing before the workbench details.
