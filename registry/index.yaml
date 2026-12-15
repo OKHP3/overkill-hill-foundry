@@ -7,6 +7,7 @@ review_interval_days: 180
 capability_project_root: capabilities
 capability_migration_contract: docs/portable-skill-foundry.md
 capability_migration_registry: registry/capability-migrations.json
+native_plugin_catalog: capabilities/README.md#native-chatgpt-plugins
 hosted_capabilities:
   - name: ReFolDec
     type: capability
@@ -33,7 +34,7 @@ hosted_capabilities:
     visibility: public
     local_path: capabilities/un-nocked-truth
     former_repository: OKHP3/foundry-unt00-un-nocked-truth
-    relationship: Consolidated FoundRy capability
+    relationship: Consolidated FoundRy capability hosting the Archery for Anyone GPT components
 repositories:
   - name: OverKill-Hill
     type: site

@@ -1,6 +1,6 @@
 # Technology inventory and update policy
 
-Original inventory reviewed 2026-09-01. Executable-helper scope reviewed 2026-10-01. Six publisher release baselines checked 2026-11-24.
+Original inventory reviewed 2026-09-01. Executable-helper scope reviewed 2026-10-01. Six publisher release baselines checked 2026-12-06.
 
 This repository is documentation-only. It does not contain a TypeScript or JavaScript application, Vite, Tailwind CSS, root application package manifest, application build system, or deployable service. The inventory therefore distinguishes technologies used by checked-in scripts from formats and standards described by the knowledge assets.
 
@@ -10,7 +10,7 @@ This repository is documentation-only. It does not contain a TypeScript or JavaS
 | --- | --- | --- | --- | --- |
 | Python | Runtime for checked-in utility scripts | Unknown, not pinned | 3.15.2 | [Python downloads](https://www.python.org/downloads/) |
 | PyYAML | Referenced validation dependency; no owning manifest | Unknown, not declared | 6.0.4 | [PyPI](https://pypi.org/project/PyYAML/) |
-| Mermaid | Documented diagram output | Unknown, no renderer checked in | 12.3.0 | [Mermaid releases](https://github.com/mermaid-js/mermaid/releases) |
+| Mermaid | Documented diagram output | Unknown, no renderer checked in | 12.4.1 | [Mermaid 12.4.1 release](https://github.com/mermaid-js/mermaid/releases/tag/mermaid%4012.4.1) |
 | PlantUML | Documented diagram syntax and output | Unknown, no renderer checked in | 1.2026.10 | [PlantUML news](https://plantuml.com/news) |
 | BPMN | Documented process-model output | 2.0.2 | 2.0.2 | [OMG BPMN 2.0.2](https://www.omg.org/spec/BPMN/2.0.2/) |
 | Markdown/CommonMark | Primary documentation format | Unknown, parser not pinned | 0.31.2 | [CommonMark](https://spec.commonmark.org/current/) |
@@ -18,7 +18,7 @@ This repository is documentation-only. It does not contain a TypeScript or JavaS
 | JSON | Metadata and structured examples | Unknown, implementation not pinned | RFC 8259 / STD 90 | [IETF RFC 8259](https://datatracker.ietf.org/doc/html/rfc8259) |
 | CSV | Documented structured output | Not versioned here | No single governing version | [RFC 4180](https://www.rfc-editor.org/rfc/rfc4180) |
 | Git/GitHub | Source control and hosting | Git client not recorded | Not applicable to repository contents | [Git](https://git-scm.com/) |
-| Node.js LTS | Bundled helper tests in seven private dependency-free packages | Unknown, no repository runtime pin | 26.13.1 | [Node.js release data](https://nodejs.org/dist/index.json) |
+| Node.js LTS | Bundled helper tests in seven private dependency-free packages | Unknown, no repository runtime pin | 26.14.0 | [Node.js 26.14.0 LTS release](https://nodejs.org/en/blog/release/v26.14.0) |
 | npm | Bundled helper tests in seven private dependency-free packages | Unknown, no repository runtime pin | 12.2.3 | [npm registry](https://registry.npmjs.org/npm/latest) |
 
 The Python and PyYAML values are release baselines, not claims about the local workstation. The repository currently records no installed runtime versions. Mermaid and PlantUML are referenced knowledge technologies only. They are not dependencies of this repository.
@@ -40,3 +40,5 @@ The automation is deliberately review-oriented. Automatically upgrading diagram 
 ## Maintenance reconciliation
 
 The November 24, 2026 review recorded Node.js LTS 26.13.1 and npm 12.2.3 for bundled helper tooling. The Python release baseline was 3.15.2. These are release observations, not installed versions or application dependencies. The checker returns an incomplete result when a publisher lookup or parser fails. The workflow runs four evidence-boundary regressions before checking live sources. The old local inventory branch is superseded: main already contains its useful fixes and removes root dependency updater jobs that had no manifests.
+
+The December 6, 2026 review checked all six publisher sources and recorded Mermaid 12.4.1 and Node.js LTS 26.14.0 as upstream release baselines for documented output and helper tooling.
