@@ -1,0 +1,9 @@
+{
+  "name": "StructRefino-Rᵧ",
+  "slug": "structrefino-ry",
+  "status": "imported",
+  "source": "origin/source.json",
+  "entryPoint": "README.md",
+  "nativePlugin": "adapters/chatgpt-plugin/plugin.json",
+  "nativeReleaseEvidence": "origin/native-plugin.json"
+}
