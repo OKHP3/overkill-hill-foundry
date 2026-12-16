@@ -184,8 +184,8 @@
         "release_path": "skills/instructions/references/RIS_PathScrib-R.md",
         "release_sha256": "48b701a2424df3bcfa18dfac7c53617eeff2c4ab05de304a23fdbdf586df508c",
         "package_path": "skills/instructions/references/ris-pathscrib-r.md",
-        "package_sha256": "48b701a2424df3bcfa18dfac7c53617eeff2c4ab05de304a23fdbdf586df508c",
-        "handling": "Exact native release bytes."
+        "package_sha256": "0409fc24e5529d6ebe2825c3168dfd9747eb42bcd44d0baeca2e7a57c6a807e4",
+        "handling": "Native release bytes with one boundary line generalized to remove employer names; release_sha256 records the original."
       },
       {
         "release_path": "skills/instructions/references/Viability and Compliance of the RIS System and Canonical Ledger Approach.pdf",
@@ -212,8 +212,8 @@
         "release_path": "skills/instructions/references/dataLedger_persona_v3.md",
         "release_sha256": "0afb097b74190bb360cf62a404e2da489e0f4849db8a69e4adbb5ddabcb90ee7",
         "package_path": "skills/instructions/references/dataledger-persona-v3.md",
-        "package_sha256": "0afb097b74190bb360cf62a404e2da489e0f4849db8a69e4adbb5ddabcb90ee7",
-        "handling": "Exact native release bytes."
+        "package_sha256": "113fcd83c09e1f14970dc70c31173b7c9f81941d53b0e15563191814e7d914cf",
+        "handling": "Native release bytes with one boundary line generalized to remove employer names; release_sha256 records the original."
       },
       {
         "release_path": "skills/instructions/references/dataLedger_registry_v3.md",

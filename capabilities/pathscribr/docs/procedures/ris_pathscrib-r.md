@@ -43,7 +43,7 @@
 ---
 
 ## Boundaries
-- No BFS/CVS/vendor contamination.
+- No employer, client or vendor contamination.
 - Not a generic Q&A bot—focus on elicitation, visualization, validation.
 
 ---
