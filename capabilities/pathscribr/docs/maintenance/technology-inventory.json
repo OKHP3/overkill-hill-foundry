@@ -1,26 +1,26 @@
 {
-  "reviewed_on": "2026-12-06",
+  "reviewed_on": "2026-12-16",
   "repository_runtime": "documentation-only",
   "technologies": [
     {
       "name": "Python",
       "role": "runtime for checked-in utility scripts",
       "in_place_version": "unknown; not pinned",
-      "latest_stable_as_of_review": "3.15.2",
+      "latest_stable_as_of_review": "3.15.3",
       "source": "https://www.python.org/downloads/"
     },
     {
       "name": "PyYAML",
       "role": "referenced Python validation dependency; no owning dependency manifest is present",
       "in_place_version": "unknown; imported but not declared",
-      "latest_stable_as_of_review": "6.0.4",
+      "latest_stable_as_of_review": "6.0.5",
       "source": "https://pypi.org/project/PyYAML/"
     },
     {
       "name": "Mermaid",
       "role": "documented process-diagram output format",
       "in_place_version": "unknown; no renderer or dependency is checked in",
-      "latest_stable_as_of_review": "12.4.1",
+      "latest_stable_as_of_review": "13.0.0",
       "source": "https://github.com/mermaid-js/mermaid/releases"
     },
     {
@@ -76,7 +76,7 @@
       "name": "Node.js LTS",
       "role": "bundled helper tests in seven private dependency-free packages",
       "in_place_version": "unknown; no repository runtime pin",
-      "latest_stable_as_of_review": "26.14.0",
+      "latest_stable_as_of_review": "26.15.0",
       "source": "https://nodejs.org/dist/index.json"
     },
     {
@@ -96,5 +96,5 @@
     "requirements.txt",
     "pyproject.toml"
   ],
-  "release_baselines_checked_on": "2026-12-06"
+  "release_baselines_checked_on": "2026-12-16"
 }
