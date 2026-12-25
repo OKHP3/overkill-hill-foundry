@@ -7,21 +7,21 @@ Canonical agent guidance for the FoundRy HMT01 Homestead-R repository.
 - **Suite:** FoundRy
 - **Repository:** `foundry-hmt01-homestead-r`
 - **Remote:** `https://github.com/OKHP3/overkill-hill-foundry/tree/main/capabilities/homesteadr`
-- **Declared type:** GPT tool
-- **Declared purpose:** Homestead and property management
+- **Origin type:** Custom GPT, preserved as a plugin package under `adapters/`
+- **Purpose:** HomeTools router (Toolbox and Trunk) for Plan, Price, and Picture. Earlier metadata read "Homestead and property management".
 - **License:** MIT, as recorded in `LICENSE`
-- **Current repository state:** Early-stage prompt and image-asset repository with a repository-local Agent Skills library. Recent commits show active maintenance, but no runnable GPT tool implementation is present in this checkout.
+- **Current state:** Imported capability holding the recovered plugin package, prompts, image assets, and a local Agent Skills library. No tested release is recorded here.
 
-The project name and declared purpose are confirmed by the existing project metadata. The early-stage assessment is an evidence-based inference from the tracked files, which currently contain prompts, images, seeded skills, and no application runtime.
+The purpose comes from the recovered instruction body in `adapters/chatgpt-plugin/skills/instructions/SKILL.md`.
 
 ## Mission, vision, and scope
 
 - **Mission:** Not documented in the repository.
 - **Vision:** Not documented in the repository.
-- **Current scope:** Preserve and develop the creative prompt and visual identity assets associated with HMT01 Homestead-R.
+- **Current scope:** Source of record for the router instructions, plugin package, and visual identity assets. No further successor build is committed.
 - **Current non-goals:** Do not infer or implement property-management workflows, data models, integrations, APIs, or a production deployment until the repository gains an explicit specification and implementation evidence.
 
-Treat the project as a creative asset and prompt source unless new repository evidence establishes a runtime or product boundary.
+The router does not draw plans, estimate costs, or render images. It routes and hands off.
 
 ## Repository layout
 
@@ -29,6 +29,8 @@ Treat the project as a creative asset and prompt source unless new repository ev
 - `docs/technology-inventory.md`: Evidence-based technology inventory, checked stable versions, and update policy.
 - `requirements-dev.txt`: Explicit PyYAML development dependency for the seeded skill validator.
 - `.github/dependabot.yml`: Weekly Dependabot monitoring for Python dependencies and future GitHub Actions.
+- `adapters/chatgpt-plugin/`: Recovered plugin package (instructions, knowledge references, icon). `adapters/chatgpt-plugin.tgz` is the exact archive.
+- `origin/`: Source and native-release records.
 - `assets/hometools/`: Paired HomeTools prompts and 1024 x 1024 visual assets.
 - `.agents/skills/`: 35 repository-local Agent Skill packages, their references, fixtures, tests, and generated catalog. These are repository tooling and guidance, not evidence of the HMT01 product runtime.
 - `LICENSE`: MIT license.
@@ -77,8 +79,8 @@ Review changed Markdown for factual alignment and inspect changed images at thei
 
 ## Known gaps and open questions
 
-- The implementation status of the GPT tool is not documented beyond the repository label and declared purpose.
-- The product mission, target users, vision, workflows, data flows, integrations, and deployment model are unknown.
+- The plugin package has no recorded test or release.
+- Target users, vision, data flows, integrations, and deployment model are unknown.
 - The intended relationship between HMT01 and the repository-local Agent Skills is not documented.
 
 Do not resolve these gaps by invention. Update this guide when repository evidence or owner direction answers them.
@@ -87,6 +89,4 @@ Do not resolve these gaps by invention. Update this guide when repository eviden
 
 When the repository gains an implementation, specification, workflow, or deployment surface, update this guide in the same change or in a focused follow-up. Recheck paths and commands before documenting them. Keep confirmed facts, inferences, and unknowns clearly separated.
 
-Updated from local repository evidence on 2026-08-05.
-
-## Imported Claude Cowork project instructions
+Updated from repository evidence and owner direction on 2026-12-25.
