@@ -18,7 +18,7 @@ This repository is documentation-only. It does not contain a TypeScript or JavaS
 | JSON | Metadata and structured examples | Unknown, implementation not pinned | RFC 8259 / STD 90 | [IETF RFC 8259](https://datatracker.ietf.org/doc/html/rfc8259) |
 | CSV | Documented structured output | Not versioned here | No single governing version | [RFC 4180](https://www.rfc-editor.org/rfc/rfc4180) |
 | Git/GitHub | Source control and hosting | Git client not recorded | Not applicable to repository contents | [Git](https://git-scm.com/) |
-| Node.js LTS | Bundled helper tests in seven private dependency-free packages | Unknown, no repository runtime pin | 26.15.0 | [Node.js 26.15.0 LTS release](https://nodejs.org/en/blog/release/v26.15.0) |
+| Node.js LTS | Bundled helper tests in seven private dependency-free packages | Unknown, no repository runtime pin | 26.15.1 | [Node.js 26.15.1 LTS release](https://nodejs.org/en/blog/release/v26.15.1) |
 | npm | Bundled helper tests in seven private dependency-free packages | Unknown, no repository runtime pin | 12.2.3 | [npm registry](https://registry.npmjs.org/npm/latest) |
 
 The Python and PyYAML values are release baselines, not claims about the local workstation. The repository currently records no installed runtime versions. Mermaid and PlantUML are referenced knowledge technologies only. They are not dependencies of this repository.
@@ -44,3 +44,4 @@ The November 24, 2026 review recorded Node.js LTS 26.13.1 and npm 12.2.3 for bun
 The December 6, 2026 review checked all six publisher sources and recorded Mermaid 12.4.1 and Node.js LTS 26.14.0 as upstream release baselines for documented output and helper tooling.
 
 The December 16, 2026 review checked all six publishers. Python 3.15.3, PyYAML 6.0.5, Mermaid 13.0.0, and Node.js LTS 26.15.0 changed since December 6. PlantUML 1.2026.10 and npm 12.2.3 stayed current. This review records upstream releases only. It leaves the renderer choice, output contracts, and runtime versions unchanged.
+The December 25, 2026 update moved the Node.js LTS baseline from 26.15.0 to 26.15.1, the one difference the CI inventory check reported that day. Review dates are unchanged.
