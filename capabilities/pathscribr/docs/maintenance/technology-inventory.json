@@ -76,7 +76,7 @@
       "name": "Node.js LTS",
       "role": "bundled helper tests in seven private dependency-free packages",
       "in_place_version": "unknown; no repository runtime pin",
-      "latest_stable_as_of_review": "26.15.0",
+      "latest_stable_as_of_review": "26.15.1",
       "source": "https://nodejs.org/dist/index.json"
     },
     {
