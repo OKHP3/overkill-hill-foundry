@@ -7,13 +7,13 @@
 **Repository:** https://github.com/OKHP3/overkill-hill-foundry/tree/main/capabilities/un-nocked-truth
 **License:** MIT, Copyright 2026 OverKill Hill P³
 
-The Un-Nocked Truth capability owns the four Archery for Anyone GPT components listed in `capability.json`. The imported repository metadata also describes an earlier proposal for logical analysis and argument integrity checking.
+The Un-Nocked Truth capability owns the four Archery for Anyone GPT components listed in `capability.json`. Un-NOCKed Truth is an archery router hub. An earlier argument-integrity checker concept is parked as a separate idea and is not part of this capability (owner decision, 2026-12-24).
 
 **Confirmed current state:** The repository contains project guidance, 35 local Agent Skill packages, three reusable project prompts, one publication mirror, four component editor records, six restored Word originals, two shared PNG designs, a `requirements.txt` dependency manifest, a technology inventory, Dependabot configuration, and license metadata. Geared-Up also has a private native plugin release with a verified source archive and release icon. Hosted execution remains untested.
 
-**Inferred status:** The earlier argument-integrity product remains at scaffold or asset-only stage, while the repository itself is an active Agent Skills incubation, evaluation, migration, and promotion workspace. Do not describe the tool as working or production-ready based on this repository alone.
+**Inferred status:** The capability also carries an Agent Skills incubation, evaluation, migration, and promotion workspace. Do not describe any component as working or production-ready based on this repository alone.
 
-**Mission and vision:** The intended mission is inferred from the declared purpose: help a user inspect reasoning and claims for logical or integrity problems. Target users, analysis method, output contract, integrations, and longer-term vision are unknown and require owner input.
+**Mission and vision:** Serve the Archery for Anyone components listed in `capability.json`. Longer-term vision and integrations are unknown and require owner input.
 
 ## Scope and boundaries
 
@@ -49,7 +49,7 @@ Do not infer a product runtime, API contract, model behavior, data flow, deploym
 - `LICENSE`: MIT license.
 - `.gitattributes`: automatic text normalization.
 
-The earlier argument-integrity proposal has no executable entry point. Geared-Up's host package is under [its native adapter](geared-up/adapters/chatgpt-plugin/).
+Geared-Up's host package is under [its native adapter](geared-up/adapters/chatgpt-plugin/).
 
 ## Technology and workflow
 
@@ -119,8 +119,6 @@ Owner input is needed to resolve:
 
 - Is this project currently active, in development, archived, or on hold?
 - What runtime, model or API, interface, and target user workflow should be implemented?
-- What are the intended input and output contracts for logical analysis?
+- What are the intended input and output contracts for each component?
 - Where should implementation, tests, and deployment configuration live when added?
 - Which related repository or external product context should this tool integrate with?
-
-## Imported Claude Cowork project instructions
