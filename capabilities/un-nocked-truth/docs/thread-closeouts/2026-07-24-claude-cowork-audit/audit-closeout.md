@@ -23,6 +23,6 @@ git ls-tree -r --name-only d2c89eb -- .agents/skills/thread-extract-ws
 git archive d2c89eb .agents/skills/thread-extract-ws
 ```
 
-## Open owner decision
+## Owner decision, 2026-12-24
 
-`AGENTS.md` still states the argument-integrity purpose next to the archery component ownership. The owner has not decided whether that idea is retired or parked as a separate concept. Neither file is changed by this record.
+Un-NOCKed Truth is the archery router hub. The argument-integrity checker is parked as a separate concept under its own name and is not part of this capability. `AGENTS.md` and `README.md` were updated to match.
