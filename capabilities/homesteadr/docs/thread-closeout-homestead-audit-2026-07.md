@@ -18,12 +18,10 @@ Superseded. The source now lives in this folder, imported on 2026-11-24 at sourc
 - The last commit was dated 2026-07-22, not the day of the audit as reported.
 - The audit did not run `git status`. The guide it approved was very likely uncommitted at the time (inferred from its size and the timestamp of commit `4a120c0`).
 
-## Open items, checked against `46677f7`
+## Resolved in the same change
 
-- The recovered GPT instructions under `adapters/chatgpt-plugin/` describe a HomeTools router that hands off to sibling tools. `AGENTS.md` still declares homestead and property management.
-- `README.md` states the GPT role and, lower down, says this is not a GPT implementation.
-- `AGENTS.md` ends with an empty "Imported Claude Cowork project instructions" heading.
+Checked against `46677f7`, three problems were open: `AGENTS.md` declared only homestead and property management while the recovered instructions describe a HomeTools router, `README.md` denied a GPT implementation below the router statement, and `AGENTS.md` ended with an empty heading. All three are fixed.
 
 ## Owner decision
 
-Unanswered: does Homestead-R remain a prompt and visual asset source, or get a skill or plugin successor? Settle that before rewriting the purpose statements in `AGENTS.md` and `README.md`.
+On 2026-12-25 the owner accepted the recommendation: keep this capability as the source of record for the router, its plugin package, and its assets. No new successor build is committed. The existing package has no recorded test or release.
