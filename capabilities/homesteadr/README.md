@@ -8,11 +8,12 @@ The [original plugin release](adapters/chatgpt-plugin.tgz) contains the exact ar
 
 The editor listed the same viability and compliance PDF twice. The native release retained both entries with distinct paths and identical SHA-256 digests.
 
-## Earlier repository inventory
+## What is here
 
-FoundRy HMT01 Homestead-R is currently an early-stage HomeTools prompt and
-visual-identity asset repository. It is not a runnable property-management
-application or GPT implementation in this checkout.
+Homestead-R is the HomeTools router. This capability holds its recovered GPT
+instructions and knowledge files as a plugin package, plus its visual-identity
+assets. The package has not been recorded here as tested or released, and there
+is no property-management application.
 
 ## Start here
 
@@ -30,11 +31,10 @@ application or GPT implementation in this checkout.
 
 ## Current status and boundaries
 
-The repository metadata names homestead and property management as the
-declared product direction. The checkout does not yet define the mission,
-users, workflows, data model, integrations, runtime, or deployment model.
-Those areas remain unresolved rather than implemented.
+Homestead-R routes Plan, Price, and Picture requests to HomeTools siblings. It
+does not draw plans, estimate costs, or render images itself. Earlier metadata
+described the direction as homestead and property management. No workflows, data
+model, integrations, or runtime for that are defined or implemented.
 
-Do not infer a working property-management product from the repository name,
-prompts, images, or local Agent Skills. Preserve the prompt and visual assets
-until an explicit product specification establishes a different boundary.
+This capability is kept as the source of record for the router, its plugin
+package, and its assets. No further successor build is committed.
