@@ -15,13 +15,12 @@ Each component directory contains its original ChatGPT identity, saved editor se
 The former `foundry-unt00-un-nocked-truth` repository contributed local Agent Skills,
 skill-evaluation evidence, migration prompts, and supporting identity assets.
 
-The historical project identity is UNT00, Un-Nocked Truth, described in project
-metadata as a proposed GPT tool for logical analysis and argument-integrity
-checking. This checkout contains no product runtime, application source, API,
+The historical project identity is UNT00, Un-Nocked Truth. Its older metadata
+described an argument-integrity checker. That concept is parked as a separate
+idea and is not part of this capability. This checkout contains no product runtime, application source, API,
 build configuration, deployment configuration, or application test suite.
 
-Do not treat the repository as proof that the proposed product is implemented or
-production-ready.
+Do not treat the repository as proof that any component is production-ready.
 
 ## Start here
 
@@ -47,7 +46,7 @@ production-ready.
 
 ## Boundaries
 
-For the earlier argument-integrity concept, audience, runtime, model or API
+For the Archery for Anyone components, audience, runtime, model or API
 integration, input and output contract, deployment target, and operational
 ownership remain open. Evaluation records and benchmark files are retained as
 evidence until their provenance and replacement status are explicitly reviewed.
