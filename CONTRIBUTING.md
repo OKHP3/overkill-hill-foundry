@@ -7,7 +7,7 @@ This is a human-readable complement to `AGENTS.md`, which is the canonical guide
 ## Before you start
 
 - Review `README.md` for the FoundRy relay’s purpose, its private/public boundary, and the role of hosted capabilities such as ReFolDec.
-- Review `AGENTS.md` sections 3 (scope), 5 (architecture and boundaries), and 8 (change conventions) before proposing or making any change.
+- Review `AGENTS.md` sections 3 (child repository scope), 7 (visibility and graduation), 8 (agent behavior), and 9 (directory contract) before proposing or making any change.
 - The repository preserves a boundary between private capture, private FoundRy development, and separately approved public releases. Contributions must remain understandable without private Notion access.
 
 ---
@@ -38,16 +38,15 @@ Contributions that do not belong here:
 2. Keep each pull request focused on one layer of change: identity, specification, example, schema, operating model, Agent Skill, or diagram. Do not bundle unrelated changes.
 3. Write a clear PR description that states what changed and why. Reference relevant sections of `AGENTS.md` or `docs/` if applicable.
 4. Do not use destructive version-control commands (`git reset --hard`, `git checkout --`) on shared branches.
-5. No repository-specific branch protection rules are currently documented. Until a policy is established, treat `main` as the integration branch and request review before merging.
+5. `main` is a protected branch. The `e2e`, `typecheck`, and `Check filename naming conventions` checks must pass, and the branch must be up to date with `main`, before a pull request can merge.
 
 ### Automatic branch cleanup
 
-The `Cleanup merged and stale branches` workflow runs weekly on Sunday. It deletes branches that have either:
+The `Cleanup merged and stale branches` workflow runs weekly on Sunday. It deletes a branch only when a pull request merged into the default branch and that pull request's final head commit is still the branch's current tip.
 
-- A merged pull request whose final head commit is still the branch's current tip, or
-- No open pull request and no commit in the last 30 days.
+Unmerged branches with no commit in the last 30 days are listed in the workflow log for review. They are not deleted, because age does not prove that a branch's work has landed.
 
-The workflow never deletes the repository's default branch, protected branches, or branches with an open pull request. Before each deletion, it rechecks those conditions and confirms the branch still has the evaluated tip. New commits pushed after a pull request merges do not qualify under the merged-branch rule and remain until they are stale. A maintainer can start it manually with a different age threshold and a dry run before allowing deletion.
+The workflow never deletes the repository's default branch, protected branches, or branches with an open pull request. Before each deletion, it rechecks those conditions and confirms the branch still has the evaluated tip. If new commits are pushed after a pull request merges, the branch is kept. A maintainer can start the workflow manually with a different age threshold for the review list, and with a dry run before allowing deletion.
 
 ---
 
@@ -79,7 +78,7 @@ Agent Skills live under `.agents/skills/<skill-name>/SKILL.md`. Before authoring
 1. Read the existing `SKILL.md` for the skill you are modifying, or the `okhp3-skill-foundry` skill for guidance on authoring new skills.
 2. Follow the progressive-disclosure structure: trigger conditions, inputs, outputs, and step-by-step procedure.
 3. Include a `**Why:**` note on any non-obvious decision so future contributors can judge edge cases.
-4. Update `.agents/skills/catalog.md` (or the equivalent index) if the skill is new.
+4. Update the index in `.agents/skills/README.md` if the skill is new.
 
 ---
 
@@ -100,7 +99,7 @@ For the broader contributor verification path, also run:
 
 ```bash
 python3 scripts/sync-report.py
-python3 -m json.tool refoldec.manifest.json >/dev/null
+python3 -m json.tool refoldec-manifest.json >/dev/null
 bash -n scripts/post-merge.sh
 python3 scripts/normalize_filenames.py . --recursive
 ```
