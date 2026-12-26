@@ -2,13 +2,16 @@
 
 ## Supported scope
 
-This repository is a documentation and process-artifact repository. It does not ship a runtime, server, or deployed application from its root. The only executable content is the Python audit utilities in `scripts/` and the Agent Skills in `.agents/skills/`.
+This repository deploys one public application: the FoundRy workbench, a static browser app built from `artifacts/custom-gpt-creator` and published to GitHub Pages by `.github/workflows/pages.yml`. Projects are stored in the visitor's browser. No server is deployed by that workflow; `artifacts/api-server` is source code only.
+
+The repository also contains the shared application source in `artifacts/mockup-sandbox`, maintenance and audit scripts in `scripts/`, GitHub Actions workflows, capability packages in `capabilities/`, and contributor Agent Skills in `.agents/skills/`.
 
 Security reports are welcome for:
 
-- Vulnerabilities in the Python scripts that could cause unsafe behavior when run by a maintainer or automated workflow.
+- Vulnerabilities in the deployed workbench, such as script injection through imported projects or unsafe content in exported packages.
+- Vulnerabilities in the repository scripts that could cause unsafe behavior when run by a maintainer or automated workflow.
 - Sensitive information (credentials, tokens, personal data) accidentally committed to the repository.
-- Dependency vulnerabilities flagged in `.github/dependabot.yml` updates that carry real risk.
+- Dependency vulnerabilities that carry real risk to the workbench, scripts, or workflows.
 
 Out of scope:
 
@@ -46,10 +49,10 @@ Include in your report:
 
 ## Dependency updates
 
-GitHub Dependabot is configured (`.github/dependabot.yml`) to submit weekly pull requests for GitHub Actions dependency updates. Maintainers review and merge these updates as part of regular repository hygiene.
+GitHub Dependabot is configured (`.github/dependabot.yml`) to submit weekly pull requests for GitHub Actions, npm, and Python dependency updates. Maintainers review and merge these updates as part of regular repository hygiene.
 
 ---
 
-## No runtime guarantee
+## No service guarantee
 
-This repository does not provide a production runtime, SLA, or uptime guarantee. Security fixes will be made on a best-effort basis consistent with the project's volunteer maintenance model.
+The workbench is provided without an SLA or uptime guarantee. Security fixes will be made on a best-effort basis consistent with the project's volunteer maintenance model.
